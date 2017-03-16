@@ -1,5 +1,5 @@
 ## Pre-defined pass/fail functions
-* ok
+* [ok](https://github.com/steven004/TestSteps/wiki/TestSteps-Functions#okcond-passdescnone-faildescnone)
 * fail
 * eq
 * ne
