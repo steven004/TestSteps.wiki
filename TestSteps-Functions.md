@@ -1,5 +1,5 @@
 ## pre-defined pass/fail functions
-ok, fail, [eq](https://github.com/steven004/TestSteps/wiki/Home/_edit#eqo1-o2-passdesc-faildesc), ne, gt, lt, le, ge, match, unmatch, has, hasnt
+ok, fail, [eq](https://github.com/steven004/TestSteps/wiki/TestSteps-Functions#eqo1-o2-passdesc-faildesc), ne, gt, lt, le, ge, match, unmatch, has, hasnt
 
 ### ok(cond, passdesc=None, faildesc=None)
 pass if cond is 0, None, or considered as True, otherwise fail. passdesc is logged when pass, or faildesc is logged
