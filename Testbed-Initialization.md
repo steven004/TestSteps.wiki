@@ -1,3 +1,5 @@
+[init_testbed](https://github.com/steven004/TestSteps/wiki/Testbed-Initialization#init_testbedfilename-namespacenone)
+
 When you write test automation scripts, you should separate the test cases logic and test bed definition. You test suites should be able to run on different similar test beds. 
 
 Test_Steps provides a way to select the test bed file you could use when you run the scripts in different places. 
