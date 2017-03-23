@@ -1,4 +1,3 @@
-# Check/Step functions
 * [step/check](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepcode_string-globalsnone-localsnone-kwargs)  
 * [steps/checks/s](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepscode_lines-globalsnone-localsnone-batchfalse) 
 
