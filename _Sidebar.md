@@ -6,6 +6,10 @@
 * [gt](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#gto1-o2-passdesc-faildesc) / [lt](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#lto1-o2-passdesc-faildesc)
 * [ge](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#geo1-o2-passdesc-faildesc) / [le](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#leo1-o2-passdesc-faildesc)
 
+## Test Step/steps functions
+* [step/check](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepcode_string-globalsnone-localsnone-kwargs)  
+* [steps/checks/s](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepscode_lines-globalsnone-localsnone-batchfalse) 
+
 ## Test Log functions
 * [test_logger](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#test_logger--logginggetloggertest)
 * [setlogger](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#setloggertestlogger)
