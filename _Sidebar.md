@@ -1,3 +1,6 @@
+## Init_testbed function
+* [init_testbed](https://github.com/steven004/TestSteps/wiki/Testbed-Initialization#init_testbedfilename-namespacenone)
+
 ## Pre-defined pass/fail functions
 * [ok](https://github.com/steven004/TestSteps/wiki/TestSteps-Functions#okcond-passdescnone-faildescnone) / [fail](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#faildesc)
 * [match](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#matcho1-o2-passdesc-faildesc) / [unmatch](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions#unmatcho1-o2-passdesc-faildesc)
