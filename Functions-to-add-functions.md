@@ -1,4 +1,5 @@
 Test_Steps provides a way to add your own pass/fail functions via a simple way. 
+[addBioOperator](https://github.com/steven004/TestSteps/wiki/Functions-to-add-functions#addbioperatorop-func),  [getOpWrapper](https://github.com/steven004/TestSteps/wiki/Functions-to-add-functions#getopwrapperop)
 
 ### addBiOperator(op, func)
 To add a pass/fail function, and map a operator to it. e.g. 
