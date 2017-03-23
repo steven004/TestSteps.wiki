@@ -1,3 +1,5 @@
+[Testbed initialization](https://github.com/steven004/TestSteps/wiki/Testbed-Initialization)
+
 [Predefined pass/fail functions](https://github.com/steven004/TestSteps/wiki/Predefined-pass-fail-functions)
 
 
@@ -7,9 +9,9 @@
 [Test Logging functions](https://github.com/steven004/TestSteps/wiki/Test-logging-functions)
 
 
-Functions to add functions
+[Functions to add functions]
 
 
-Testbed initialization
+
 
 
