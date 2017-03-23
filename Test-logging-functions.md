@@ -1,4 +1,7 @@
-test_logger, setlogger, log_new_func, auto_func_detection
+[test_logger](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#test_logger--logginggetloggertest)
+[setlogger](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#setloggertestlogger)
+[log_new_func](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#log_new_funcnamenone-pathnone)
+[auto_func_detection](https://github.com/steven004/TestSteps/wiki/Test-logging-functions#auto_func_detectionautotrue)
 
 
 ### test_logger = logging.getLogger("Test")
