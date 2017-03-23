@@ -1,6 +1,6 @@
 # Check/Step functions
-* [step/check]()  
-* [steps/checks/s]() 
+* [step/check](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepcode_string-globalsnone-localsnone-kwargs)  
+* [steps/checks/s](https://github.com/steven004/TestSteps/wiki/Check-Step-functions#stepscode_lines-globalsnone-localsnone-batchfalse) 
 
 Check/Step functions are wrapped functions for pass/fail auto-log functions, it will execute the pass/fail functions and log the results, and also provide different options to make a complicated step into one line. 
 
@@ -30,6 +30,8 @@ The following option will try 5 times if not passed (you will see you will be lu
 ### step(code_string, globals=None, locals=None, **kwargs)
 ### check(code_string, globals=None, locals=None, **kwargs)
 Both functions are the same, just another name. See options above
+
+
 
 ### steps(code_lines, globals=None, locals=None, batch=False)
 ### checks(code_lines, globals=None, locals=None, batch=False)
