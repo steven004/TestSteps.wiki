@@ -4,7 +4,7 @@
 Check/Step functions
 
 
-Test Logging functions
+[Test Logging functions](https://github.com/steven004/TestSteps/wiki/Test-logging-functions)
 
 
 Functions to add functions
