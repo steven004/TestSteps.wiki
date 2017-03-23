@@ -23,6 +23,8 @@ This is for pytest or nose plugin use. Do not use this functions in normal cases
 ### auto_func_detection(auto=True)
 To define if allowed to detect function (case name) automatically. By default, it's true, so that the case could be logged before steps/checks logged in the particular case. 
 
+This is also used to temporarily disable function/case detection, e.g. when you invoke another function in a case, but you will count all the check in the invoked function into your case, you could disable the function auto-detection in the child function. See lesson6 in the source code test_examples folder.  
+
 
 
 
