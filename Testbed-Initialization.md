@@ -5,7 +5,7 @@ Test_Steps provides a way to select the test bed file you could use when you run
 ## TESTSUITE_CONFIG_PATH environment variable
 This environment variable is to define where to find your test bed file when running your scripts. It could be different when you run your cases in CI environment via Jenkins, or you run it locally for debugging. 
 
-## def init_testbed(filename='', namespace=None)
+## init_testbed(filename='', namespace=None)
 Automatically initialize the test bed for test. There are two types of test bed files supported: 
 1. .yaml file
 2. .py file
