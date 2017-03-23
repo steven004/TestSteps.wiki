@@ -10,6 +10,7 @@ check(' googleurlconn.search("TestSteps Python") => "steven004" ')
 ```
 
 However, the following function provide timeout option, it will wait 10s for response, then fail if no response
+
 `check(' googleurlconn.search("TestSteps Python") => "steven004" ', timeout=10)` 
 
 The following option will try 5 times if not passed (you will see you will be lucky most time :-))
